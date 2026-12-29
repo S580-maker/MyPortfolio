@@ -5,12 +5,10 @@ import { projects } from "@/data/projects";
 export default function Projects() {
   return (
     <Section id="projects" label="Selected work">
-      <div className="flex flex-wrap items-end justify-between gap-6">
-        <div>
-          <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">01 / WORK</p>
-          <h2 data-reveal className="mt-3 section-heading font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Work gallery</h2>
-        </div>
-        <p data-reveal className="max-w-xl text-lg text-ink-soft">
+      <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">01 / WORK</p>
+      <div className="mt-3 flex flex-wrap items-end justify-between gap-6">
+        <h2 data-reveal className="section-heading font-display text-4xl font-semibold leading-[1.05] tracking-[-0.03em] md:text-6xl">Work gallery</h2>
+        <p data-reveal className="max-w-xl pb-1 text-lg text-ink-soft">
           Live products I have built — starting with Skillflex, my student services marketplace.
         </p>
       </div>

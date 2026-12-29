@@ -333,7 +333,7 @@ body::after {
 .toolkit-provider-pair span:last-child { background: #d97757; color: white; }
 .toolkit-icon:focus-visible .toolkit-icon-label, .toolkit-icon.is-current .toolkit-icon-label { color: var(--color-burnt); }
 .toolkit-icon:focus-visible { outline: 2px solid var(--color-burnt); outline-offset: 4px; }
-.toolkit-caps { border-top: 1px solid var(--color-line); }
+.toolkit-caps { }
 .toolkit-cap {
   position: relative;
   display: grid;
