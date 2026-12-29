@@ -103,7 +103,7 @@ export default function Toolkit() {
     <Section id="toolkit" label="Skills and capabilities">
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">02 / CAPABILITIES</p>
       <div className="mt-3 grid gap-6 md:grid-cols-[1.1fr_.9fr] md:items-end">
-        <h2 data-reveal className="section-heading max-w-xl font-display text-4xl font-semibold leading-[1.05] tracking-[-0.03em] md:text-5xl">Skills and capabilities</h2>
+        <h2 data-reveal className="section-heading font-display text-[clamp(2rem,4.2vw,3rem)] font-semibold leading-[1.05] tracking-[-0.03em]">Skills and capabilities</h2>
         <p data-reveal className="max-w-xl text-base leading-relaxed text-ink-soft md:justify-self-end md:pb-1 md:text-lg">
           Backend and full-stack development is what I build with; cloud, infrastructure, and DevOps are what I&apos;m exploring.
         </p>
@@ -174,11 +174,11 @@ export default function Toolkit() {
                 >
                   <span className="toolkit-cap-index" aria-hidden="true">{capability.number}</span>
                   <div className="min-w-0">
-                    <div className="flex items-start justify-between gap-4">
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                       <h3 className="section-heading font-display text-xl font-semibold leading-tight tracking-[-0.03em] md:text-[1.35rem]">{capability.title}</h3>
                       <span className="mt-1 flex shrink-0 items-center gap-2 font-mono text-[10px] text-ink-soft"><LevelDot level={capability.level} />{LEVEL_LABEL[capability.level]}</span>
                     </div>
-                    <p className="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">{capability.body}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-ink-soft">{capability.body}</p>
                   </div>
                 </article>
               </li>

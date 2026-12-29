@@ -14,7 +14,7 @@ export const skillGroups: {
     ],
   },
   {
-    category: "Currently exploring: Infrastructure, cloud & AI",
+    category: "Exploring · Infrastructure, cloud & AI",
     items: [
       { name: "Linux", level: "exploring" },
       { name: "Networking", level: "exploring" },
@@ -44,7 +44,7 @@ export const capabilities: {
   },
   {
     number: "02",
-    title: "Cloud and infrastructure",
+    title: "Cloud & infrastructure",
     body: "Exploring Linux, networking, containers, deployment, and cloud-native systems.",
     level: "exploring",
   },

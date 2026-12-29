@@ -6,7 +6,7 @@ export default function Journey() {
   return (
     <Section id="journey" label="Engineering journey">
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">04 / JOURNEY</p>
-      <h2 data-build-item className="mt-3 section-heading font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Engineering journey</h2>
+      <h2 data-build-item className="mt-3 section-heading font-display text-[clamp(2rem,5vw,3.5rem)] font-semibold leading-[1.05] tracking-[-0.03em]">Engineering journey</h2>
       <p data-build-item className="mt-4 max-w-2xl text-lg text-ink-soft">
         What I build today, what I am exploring, and where I am heading — kept separate on purpose.
       </p>
@@ -18,7 +18,7 @@ export default function Journey() {
             <span
               data-node
               aria-hidden
-              className={`absolute -left-[7px] top-2 size-3.5 rounded-full border-2 bg-cream transition-colors duration-500 ${step.status === "ahead" ? "border-dashed border-ink-soft" : "border-ink"}`}
+              className={`absolute -left-[7px] top-[1.8rem] size-3.5 md:left-0 rounded-full border-2 bg-cream transition-colors duration-500 ${step.status === "ahead" ? "border-dashed border-ink-soft" : "border-ink"}`}
             />
             <div className="flex flex-wrap items-center gap-3">
               <span className="font-mono text-xs text-ink-soft">Stage {i + 1}</span>

@@ -102,7 +102,7 @@ export default function Navigation() {
         <div className="flex items-center gap-2">
           <button
             type="button"
-            className="rounded-full border border-line px-3 py-2 font-mono text-[11px] transition-colors hover:border-ink"
+            className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-line px-3 py-2 font-mono text-[11px] transition-colors hover:border-ink"
             onClick={toggleTheme}
             aria-label={`Theme: ${theme}. Switch to ${theme === "dark" ? "light" : "dark"} theme`}
             aria-pressed={theme === "dark"}
@@ -112,12 +112,12 @@ export default function Navigation() {
             <span aria-hidden className="mx-1 text-ink-soft">/</span>
             <span className={theme === "dark" ? "font-bold text-ink underline decoration-burnt decoration-2 underline-offset-4" : "text-ink-soft"}>DARK</span>
           </button>
-          <a href="#contact" className="hidden rounded-full bg-burnt px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-cream sm:inline-flex">
+          <a href="#contact" className="hidden min-h-10 items-center whitespace-nowrap rounded-full bg-burnt px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-cream sm:inline-flex">
             Hire me
           </a>
           <button
             type="button"
-            className="rounded-full border border-ink px-4 py-1.5 text-sm lg:hidden"
+            className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-ink px-4 py-1.5 text-sm lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((o) => !o)}
