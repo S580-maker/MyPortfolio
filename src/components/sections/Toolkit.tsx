@@ -103,7 +103,7 @@ export default function Toolkit() {
     <Section id="toolkit" label="Skills and capabilities">
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">02 / CAPABILITIES</p>
       <div className="mt-3 grid gap-6 md:grid-cols-[1.1fr_.9fr] md:items-end">
-        <h2 data-reveal className="section-heading font-display text-[clamp(2rem,4.2vw,3rem)] font-semibold leading-[1.05] tracking-[-0.03em]">Skills and capabilities</h2>
+        <h2 data-reveal className="section-heading font-display text-[clamp(1.85rem,3.6vw,2.7rem)] lg:whitespace-nowrap font-semibold leading-[1.05] tracking-[-0.03em]">Skills and capabilities</h2>
         <p data-reveal className="max-w-xl text-base leading-relaxed text-ink-soft md:justify-self-end md:pb-1 md:text-lg">
           Backend and full-stack development is what I build with; cloud, infrastructure, and DevOps are what I&apos;m exploring.
         </p>
