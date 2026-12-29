@@ -101,19 +101,17 @@ export default function Toolkit() {
 
   return (
     <Section id="toolkit" label="Skills and capabilities">
-      <div className="grid gap-6 md:grid-cols-[1.1fr_.9fr] md:items-end">
-        <div>
-          <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">02 / CAPABILITIES</p>
-          <h2 data-reveal className="section-heading mt-3 max-w-xl font-display text-4xl font-semibold tracking-[-0.03em] md:text-5xl">Skills and capabilities</h2>
-        </div>
-        <p data-reveal className="max-w-xl text-base leading-relaxed text-ink-soft md:justify-self-end md:text-lg">
+      <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">02 / CAPABILITIES</p>
+      <div className="mt-3 grid gap-6 md:grid-cols-[1.1fr_.9fr] md:items-end">
+        <h2 data-reveal className="section-heading max-w-xl font-display text-4xl font-semibold leading-[1.05] tracking-[-0.03em] md:text-5xl">Skills and capabilities</h2>
+        <p data-reveal className="max-w-xl text-base leading-relaxed text-ink-soft md:justify-self-end md:pb-1 md:text-lg">
           Backend and full-stack development is what I build with; cloud, infrastructure, and DevOps are what I&apos;m exploring.
         </p>
       </div>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-[1.05fr_.95fr] lg:gap-14">
         <div data-reveal data-fabrication-target className="toolkit-field">
-          <div className="mb-6 flex items-end justify-between gap-4 border-b border-line pb-4">
+          <div className="mb-6 flex min-h-[4.25rem] items-end justify-between gap-4 border-b border-line pb-4">
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft">Technology index</p>
               <h3 className="mt-2 font-display text-2xl font-semibold tracking-tight">Building &amp; exploring</h3>
@@ -159,17 +157,20 @@ export default function Toolkit() {
           </ul>
         </div>
 
-        <div className="toolkit-capabilities lg:sticky lg:top-24 lg:self-start">
-          <div className="mb-2 flex items-center justify-between border-b border-line pb-4">
-            <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft">Engineering capabilities</p>
-            <span className="font-mono text-[10px] text-ink-soft">FOUR DISCIPLINES</span>
+        <div className="toolkit-capabilities lg:self-start">
+          <div className="mb-6 flex min-h-[4.25rem] items-end justify-between gap-4 border-b border-line pb-4">
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft">Engineering capabilities</p>
+              <h3 className="mt-2 font-display text-2xl font-semibold tracking-tight">Four disciplines</h3>
+            </div>
+            <span className="font-mono text-[10px] text-ink-soft">01 — 04</span>
           </div>
           <ol className="toolkit-caps">
             {capabilities.map((capability, index) => (
               <li key={capability.number}>
                 <article
                   data-build-item
-                  className={`toolkit-cap ${index % 2 ? "is-offset" : ""} ${activeCapability === index ? "is-current" : ""}`}
+                  className={`toolkit-cap ${activeCapability === index ? "is-current" : ""}`}
                 >
                   <span className="toolkit-cap-index" aria-hidden="true">{capability.number}</span>
                   <div className="min-w-0">
