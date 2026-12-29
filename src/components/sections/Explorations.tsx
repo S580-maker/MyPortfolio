@@ -5,13 +5,13 @@ export default function Explorations() {
   return (
     <Section id="explorations" label="Current explorations">
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">05 / OPEN QUESTIONS</p>
-      <div className="mt-3 grid gap-6 md:grid-cols-[1fr_.7fr] md:items-end">
-        <h2 data-reveal className="font-display text-4xl font-semibold tracking-tight md:text-6xl">Current explorations</h2>
+      <div className="mt-3 grid gap-6 md:grid-cols-[1.2fr_.8fr] md:items-end">
+        <h2 data-reveal className="section-heading font-display text-4xl font-semibold tracking-tight md:text-5xl">Current explorations</h2>
         <p data-reveal className="max-w-xl leading-relaxed text-ink-soft">
           Areas I&apos;m exploring, distinct from the backend work I ship today. These diagrams are study maps, not shipped systems.
         </p>
       </div>
-      <div className="mt-10 grid gap-4 lg:grid-cols-2">
+      <div className="mt-8 grid gap-4 lg:grid-cols-2">
         {explorations.map((item, index) => (
           <article key={item.title} data-build-item className="border-t border-line bg-sand/20 px-1 py-6 md:px-4 md:py-8">
             <div className="flex items-center justify-between gap-4">

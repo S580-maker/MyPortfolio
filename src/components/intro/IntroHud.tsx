@@ -34,7 +34,7 @@ export default function IntroHud() {
             document.documentElement.dataset.skipIntroRequested = "true";
             window.dispatchEvent(new Event(SKIP_INTRO_EVENT));
           }}
-          className="shrink-0 whitespace-nowrap rounded-full border border-ink bg-cream px-5 py-2.5 text-sm font-medium transition-colors hover:bg-ink hover:text-cream"
+          className="shrink-0 whitespace-nowrap rounded-full border border-ink bg-cream min-h-12 px-7 py-3.5 text-base font-medium transition-colors hover:bg-ink hover:text-cream"
         >
           Skip intro
         </button>

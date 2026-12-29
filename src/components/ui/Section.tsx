@@ -10,7 +10,7 @@ interface Props {
 export default function Section({ id, children, className = "", label }: Props) {
   return (
     <section id={id} data-build-section={id} aria-label={label} className={`relative ${className}`}>
-      <div className="mx-auto max-w-5xl px-6 py-16 md:px-10 md:py-20">{children}</div>
+      <div className="mx-auto max-w-5xl px-6 py-12 md:px-10 md:py-14">{children}</div>
     </section>
   );
 }

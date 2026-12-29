@@ -8,7 +8,7 @@ export default function Projects() {
       <div className="flex flex-wrap items-end justify-between gap-6">
         <div>
           <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">01 / WORK</p>
-          <h2 data-reveal className="mt-3 font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Work gallery</h2>
+          <h2 data-reveal className="mt-3 section-heading font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Work gallery</h2>
         </div>
         <p data-reveal className="max-w-xl text-lg text-ink-soft">
           Live products I have built — starting with Skillflex, my student services marketplace.

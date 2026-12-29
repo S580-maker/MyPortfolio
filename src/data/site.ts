@@ -13,8 +13,8 @@ export const site = {
   about: {
     headline: "Building real products, exploring cloud & DevOps.",
     paragraphs: [
-      "I build backend systems through application logic, APIs, database design, and secure systems — and ship them as live products.",
-      "Alongside building, I'm exploring cloud-native infrastructure and DevOps. This portfolio distinguishes what I build today from what I'm exploring next.",
+      "My work sits in the parts users rely on without seeing: APIs, data models, authentication, payments, and the rules that keep a product honest. I ship those as live products, not demos.",
+      "Alongside that, I'm exploring cloud-native infrastructure and DevOps — how reliable systems are deployed and run. This portfolio keeps what I build today separate from what I'm exploring next.",
     ],
     focus: [
       { title: "Backend engineering", body: "Application architecture, APIs, data, and security — in live products." },
