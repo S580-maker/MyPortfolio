@@ -8,7 +8,7 @@ export default function Explorations() {
       <div className="mt-3 grid gap-6 md:grid-cols-[1fr_.7fr] md:items-end">
         <h2 data-reveal className="font-display text-4xl font-semibold tracking-tight md:text-6xl">Current explorations</h2>
         <p data-reveal className="max-w-xl leading-relaxed text-ink-soft">
-          Areas I&apos;m exploring, distinct from the backend skills I&apos;m learning. These diagrams are study maps, not shipped systems.
+          Areas I&apos;m exploring, distinct from the backend work I ship today. These diagrams are study maps, not shipped systems.
         </p>
       </div>
       <div className="mt-10 grid gap-4 lg:grid-cols-2">

@@ -100,14 +100,14 @@ export default function Toolkit() {
   const activeCapability = focusedCapability ?? selectedCapability;
 
   return (
-    <Section id="toolkit" label="Skills and learning path">
+    <Section id="toolkit" label="Skills and capabilities">
       <div className="grid gap-6 md:grid-cols-[.9fr_1.1fr] md:items-end">
         <div>
           <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">02 / CAPABILITIES</p>
-          <h2 data-reveal className="mt-3 max-w-xl font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Skills and learning path</h2>
+          <h2 data-reveal className="mt-3 max-w-xl font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Skills and capabilities</h2>
         </div>
         <p data-reveal className="max-w-xl text-base leading-relaxed text-ink-soft md:justify-self-end md:text-lg">
-          Backend engineering is what I&apos;m learning; cloud, infrastructure, and AI are what I&apos;m exploring.
+          Backend and full-stack development is what I build with; cloud, infrastructure, and DevOps are what I&apos;m exploring.
         </p>
       </div>
 
@@ -116,7 +116,7 @@ export default function Toolkit() {
           <div className="mb-6 flex items-end justify-between gap-4 border-b border-line pb-4">
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft">Technology index</p>
-              <h3 className="mt-2 font-display text-2xl font-semibold tracking-tight">Learning &amp; exploration</h3>
+              <h3 className="mt-2 font-display text-2xl font-semibold tracking-tight">Building &amp; exploring</h3>
             </div>
             <span className="font-mono text-[10px] text-ink-soft">01 — 14</span>
           </div>

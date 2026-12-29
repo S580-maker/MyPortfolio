@@ -18,7 +18,7 @@ function ContactIcon({ kind }: { kind: ContactKind }) {
 }
 
 export default function Contact() {
-  const { email, github, linkedin, other } = site.links;
+  const { email, github, linkedin, cv, other } = site.links;
   const displayUrl = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
   const rows = [
     { kind: "email" as const, label: "Email", href: `mailto:${email}`, text: email },
@@ -42,13 +42,17 @@ export default function Contact() {
             <span>work</span>
             <span>together.</span>
           </h2>
-          <p className="contact-lead">Open to learning, collaboration, and meaningful work.</p>
+          <p className="contact-lead">Open to backend / full-stack roles, collaboration, and meaningful work.</p>
           <p className="contact-note">
-            I&apos;m learning backend engineering and exploring cloud, infrastructure, and AI. Reach out if you&apos;d like to connect.
+            I build backend systems and real products, and I&apos;m exploring cloud and DevOps. Reach out if you&apos;d like to connect.
           </p>
           <a className="contact-message" href={`mailto:${email}`}>
             <span>Send me a message</span>
             <span aria-hidden="true">→</span>
+          </a>
+          <a className="contact-message" href={cv} download>
+            <span>Download my CV</span>
+            <span aria-hidden="true">↓</span>
           </a>
         </div>
 

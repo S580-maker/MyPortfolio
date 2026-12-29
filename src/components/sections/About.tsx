@@ -23,7 +23,7 @@ export default function About() {
           </div>
           <div className="pt-2">
             <p className="font-display font-semibold">{site.name}</p>
-            <p className="mt-1 max-w-[16ch] text-sm leading-relaxed text-ink-soft">Backend: learning · Cloud &amp; AI: exploring</p>
+            <p className="mt-1 max-w-[16ch] text-sm leading-relaxed text-ink-soft">Backend / Full-Stack Developer · Cloud &amp; DevOps: exploring</p>
           </div>
         </div>
         <div className="relative">
@@ -33,7 +33,7 @@ export default function About() {
           <div data-about-pillars className="mt-7 grid gap-x-8 gap-y-5 sm:grid-cols-2">
             {focus.map((item, index) => (
               <article key={item.title} data-reveal className="border-t border-line pt-4">
-                <p className="font-mono text-[10px] text-ink-soft">{index === 0 ? "01 / LEARNING" : "02 / EXPLORING"}</p>
+                <p className="font-mono text-[10px] text-ink-soft">{index === 0 ? "01 / BUILDING" : "02 / EXPLORING"}</p>
                 <h3 className="mt-3 font-display font-semibold">{item.title}</h3>
                 <p className="mt-1 text-sm leading-relaxed text-ink-soft">{item.body}</p>
               </article>

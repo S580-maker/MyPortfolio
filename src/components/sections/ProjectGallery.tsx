@@ -167,6 +167,13 @@ export default function ProjectGallery({ projects }: { projects: Project[] }) {
         </div>
         <h3 className="mt-3 font-display text-2xl font-semibold tracking-[-0.035em] md:text-4xl">{project.title}</h3>
         <p className="mx-auto mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft md:text-base">{project.description}</p>
+        {project.technologies.length > 0 && (
+          <ul className="mt-4 flex flex-wrap justify-center gap-2" aria-label={`${project.title} technologies`}>
+            {project.technologies.map((tech) => (
+              <li key={tech} className="rounded-full border border-line px-3 py-1 font-mono text-[11px] text-ink-soft">{tech}</li>
+            ))}
+          </ul>
+        )}
         {project.liveUrl && (
           <a className="project-gallery-link mt-4" href={project.liveUrl} target="_blank" rel="noopener noreferrer">
             Visit live project <span aria-hidden>↗</span>

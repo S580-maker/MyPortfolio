@@ -8,7 +8,7 @@ export default function Journey() {
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">04 / JOURNEY</p>
       <h2 data-build-item className="mt-3 font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Engineering journey</h2>
       <p data-build-item className="mt-5 max-w-xl text-lg text-ink-soft">
-        Where I have built, where I am learning, and where I am heading, kept separate on purpose.
+        What I build today, what I am exploring, and where I am heading — kept separate on purpose.
       </p>
       <ol data-journey-list className="relative mt-16 ml-3 space-y-14">
         <span aria-hidden className="absolute -left-px top-2 bottom-2 w-px bg-line" />

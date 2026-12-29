@@ -4,7 +4,7 @@ export const journey: { title: string; status: Level; body: string }[] = [
   {
     title: "Backend engineering",
     status: "learning",
-    body: "Learning to build reliable application backends, APIs, data models, and security-conscious systems.",
+    body: "Building reliable application backends, APIs, data models, and security-conscious systems.",
   },
   {
     title: "Cloud-native systems",

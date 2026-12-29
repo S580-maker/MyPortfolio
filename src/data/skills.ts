@@ -39,7 +39,7 @@ export const capabilities: {
   {
     number: "01",
     title: "Backend engineering",
-    body: "Learning APIs, application architecture, data modelling, and security-conscious workflows.",
+    body: "Building APIs, application architecture, data modelling, and security-conscious workflows in live products.",
     level: "learning",
   },
   {

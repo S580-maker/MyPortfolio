@@ -5,7 +5,7 @@ import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
 import { site } from "@/data/site";
 
-const title = `${site.name} | Backend Engineering Learner`;
+const title = `${site.name} | Backend / Full-Stack Developer`;
 const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
 const siteUrl = vercelHost ? `https://${vercelHost}` : site.url;
 

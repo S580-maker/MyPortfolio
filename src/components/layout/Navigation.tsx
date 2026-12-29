@@ -81,7 +81,7 @@ export default function Navigation() {
     <header data-chrome className="fixed inset-x-0 top-0 z-[25] border-b border-line/70 bg-cream/85 backdrop-blur-sm">
       <nav aria-label="Primary" className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-10">
         <a href="#hero" data-interactive className="font-display text-base font-semibold tracking-tight">
-          {site.name}<span className="ml-2 hidden font-mono text-[11px] font-normal text-ink-soft xl:inline">/ Backend: Learning</span>
+          {site.name}<span className="ml-2 hidden font-mono text-[11px] font-normal text-ink-soft xl:inline">/ Backend Developer</span>
         </a>
         <ul className="hidden items-center gap-4 lg:flex xl:gap-5">
           {NAV_ITEMS.map((n) => (
