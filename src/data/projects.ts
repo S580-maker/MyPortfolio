@@ -17,6 +17,22 @@ export interface Project {
 // Keep project details grounded in supplied screenshots and live pages.
 export const projects: Project[] = [
   {
+    id: "skillflex",
+    title: "Skillflex",
+    category: "Student services marketplace",
+    description:
+      "A live marketplace connecting students with service providers: service discovery, bookings, in-app chat, and structured price negotiation — customers offer, providers accept, counter, or decline, and the agreed price is locked into the booking. Paystack payments, a provider earnings ledger, and delayed withdrawals.",
+    technologies: ["Node.js", "Express", "React", "Vite", "TypeScript", "Supabase", "PostgreSQL", "Paystack"],
+    screenshots: [{
+      src: "/images/projects/skill-flex.png",
+      alt: "Skillflex student services marketplace landing page",
+      width: 1364,
+      height: 631,
+    }],
+    liveUrl: "https://skillmate-six.vercel.app/",
+    status: "Live",
+  },
+  {
     id: "src-sports-academy",
     title: "SRC Sports Academy",
     category: "Sports academy",
@@ -29,21 +45,6 @@ export const projects: Project[] = [
       height: 629,
     }],
     liveUrl: "https://obodai-github-io.vercel.app/",
-    status: "Live",
-  },
-  {
-    id: "skill-flex",
-    title: "Skill Flex",
-    category: "Campus marketplace",
-    description: "A campus marketplace where students can discover services, connect with providers, and offer their own skills.",
-    technologies: [],
-    screenshots: [{
-      src: "/images/projects/skill-flex.png",
-      alt: "Skill Flex student skills marketplace landing page",
-      width: 1364,
-      height: 631,
-    }],
-    liveUrl: "https://skillmate-six.vercel.app/landing.html",
     status: "Live",
   },
   {

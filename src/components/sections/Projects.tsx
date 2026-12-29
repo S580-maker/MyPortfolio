@@ -11,7 +11,7 @@ export default function Projects() {
           <h2 data-reveal className="mt-3 font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Work gallery</h2>
         </div>
         <p data-reveal className="max-w-xl text-lg text-ink-soft">
-          A few of my live projects across sports, student services, and learning.
+          Live products I have built — starting with Skillflex, my student services marketplace.
         </p>
       </div>
 

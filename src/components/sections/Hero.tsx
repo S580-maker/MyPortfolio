@@ -42,7 +42,8 @@ export default function Hero() {
           <div className="flex flex-col items-start gap-4 sm:items-end">
             <div data-hero data-hero-cta data-hero-actions className="flex flex-wrap gap-2 sm:justify-end">
               <Button href="#projects">Explore my work</Button>
-              <Button href="#toolkit" variant="ghost">My learning path</Button>
+              <Button href="#toolkit" variant="ghost">My skills</Button>
+              <Button href={site.links.cv} variant="ghost">Download CV</Button>
               <Button href="#contact" variant="ghost">Contact</Button>
             </div>
             <p data-hero data-hero-focus className="flex items-center gap-3 font-mono text-xs text-ink-soft">
