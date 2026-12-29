@@ -40,7 +40,7 @@ export default function Hero() {
             <p data-hero data-hero-description className="max-w-2xl text-balance text-sm leading-relaxed text-ink-soft md:text-base">{site.hero.description}</p>
           </div>
           <div className="flex flex-col items-start gap-4 sm:items-end">
-            <div data-hero data-hero-cta data-hero-actions className="flex flex-wrap gap-2 sm:justify-end">
+            <div data-hero data-hero-cta data-hero-actions className="grid grid-cols-2 gap-2 sm:justify-items-end">
               <Button href="#projects">Explore my work</Button>
               <Button href="#toolkit" variant="ghost">My skills</Button>
               <Button href={site.links.cv} variant="ghost">Download CV</Button>

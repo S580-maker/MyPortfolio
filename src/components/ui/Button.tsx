@@ -9,7 +9,7 @@ export default function Button({ href, children, variant = "primary" }: { href: 
     <a
       href={href}
       data-interactive
-      className={`group inline-flex items-center rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 ${style}`}
+      className={`group inline-flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-5 py-3 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 ${style}`}
     >
       {children}
       <span aria-hidden className="ml-2 inline-block transition-transform duration-300 group-hover:translate-x-0.5">→</span>

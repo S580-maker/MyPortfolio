@@ -46,14 +46,16 @@ export default function Contact() {
           <p className="contact-note">
             Have a role, a product idea, or a system that needs a careful backend? Send a message — I reply to every serious enquiry.
           </p>
-          <a className="contact-message" href={`mailto:${email}`}>
-            <span>Send me a message</span>
-            <span aria-hidden="true">→</span>
-          </a>
-          <a className="contact-message" href={cv} download>
-            <span>Download my CV</span>
-            <span aria-hidden="true">↓</span>
-          </a>
+          <div className="contact-actions">
+            <a className="contact-message" href={`mailto:${email}`}>
+              <span>Send me a message</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a className="contact-message" href={cv} download>
+              <span>Download my CV</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
         </div>
 
         <ul id="contact-links" className="contact-list" aria-label="Contact links">

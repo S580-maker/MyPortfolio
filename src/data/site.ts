@@ -1,7 +1,7 @@
 export const site = {
   name: "Stephen Obodai",
   role: "Backend / Full-Stack Developer | Exploring Cloud & DevOps",
-  url: "http://localhost:3000",
+  url: "https://my-portfolio-sigma-rust-16.vercel.app",
   description:
     "Backend / full-stack developer building real products with Node.js, TypeScript, React and PostgreSQL, and exploring cloud infrastructure and DevOps.",
   currentFocus: "Building Skillflex; exploring cloud infrastructure and DevOps.",

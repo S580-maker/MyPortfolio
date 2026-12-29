@@ -7,7 +7,7 @@ export default function Projects() {
     <Section id="projects" label="Selected work">
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">01 / WORK</p>
       <div className="mt-3 flex flex-wrap items-end justify-between gap-6">
-        <h2 data-reveal className="section-heading font-display text-4xl font-semibold leading-[1.05] tracking-[-0.03em] md:text-6xl">Work gallery</h2>
+        <h2 data-reveal className="section-heading font-display text-[clamp(2rem,5vw,3.5rem)] font-semibold leading-[1.05] tracking-[-0.03em]">Work gallery</h2>
         <p data-reveal className="max-w-xl pb-1 text-lg text-ink-soft">
           Live products I have built — starting with Skillflex, my student services marketplace.
         </p>
