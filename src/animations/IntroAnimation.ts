@@ -56,6 +56,7 @@ export function playIntro({ reduced }: Options) {
   if (bar) gsap.set(bar, { scaleX: 0, transformOrigin: "left center" });
 
   const timeline = gsap.timeline({ defaults: { ease: "power3.out" } });
+  timeline.timeScale(1.8); // ~5s total instead of 9s
   const install = (
     element: HTMLElement | null,
     at: number,

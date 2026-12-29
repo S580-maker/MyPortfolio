@@ -6,15 +6,15 @@ export default function Journey() {
   return (
     <Section id="journey" label="Engineering journey">
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">04 / JOURNEY</p>
-      <h2 data-build-item className="mt-3 font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Engineering journey</h2>
-      <p data-build-item className="mt-5 max-w-xl text-lg text-ink-soft">
+      <h2 data-build-item className="mt-3 section-heading font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Engineering journey</h2>
+      <p data-build-item className="mt-4 max-w-2xl text-lg text-ink-soft">
         What I build today, what I am exploring, and where I am heading — kept separate on purpose.
       </p>
-      <ol data-journey-list className="relative mt-16 ml-3 space-y-14">
-        <span aria-hidden className="absolute -left-px top-2 bottom-2 w-px bg-line" />
-        <span aria-hidden data-journey-line className="absolute -left-px top-2 bottom-2 w-px origin-top bg-burnt" />
+      <ol data-journey-list className="relative mt-10 ml-3 grid gap-x-12 gap-y-10 md:ml-0 md:grid-cols-2">
+        <span aria-hidden className="absolute -left-px top-2 bottom-2 w-px bg-line md:hidden" />
+        <span aria-hidden data-journey-line className="absolute -left-px top-2 bottom-2 w-px origin-top bg-burnt md:hidden" />
         {journey.map((step, i) => (
-          <li key={step.title} data-build-item className="relative pl-10">
+          <li key={step.title} data-build-item className="relative border-t border-line pt-6 pl-10 md:pl-8">
             <span
               data-node
               aria-hidden

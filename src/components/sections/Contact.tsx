@@ -44,7 +44,7 @@ export default function Contact() {
           </h2>
           <p className="contact-lead">Open to backend / full-stack roles, collaboration, and meaningful work.</p>
           <p className="contact-note">
-            I build backend systems and real products, and I&apos;m exploring cloud and DevOps. Reach out if you&apos;d like to connect.
+            Have a role, a product idea, or a system that needs a careful backend? Send a message — I reply to every serious enquiry.
           </p>
           <a className="contact-message" href={`mailto:${email}`}>
             <span>Send me a message</span>

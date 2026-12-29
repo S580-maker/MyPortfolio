@@ -7,6 +7,7 @@ import { runThemeDroplet } from "@/animations/ThemeDroplet";
 export default function Navigation() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("");
+  const [theme, setTheme] = useState<"light" | "dark">("light");
   const progressRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -56,7 +57,12 @@ export default function Navigation() {
   const link = (id: string) =>
     `relative py-1 text-[13px] transition-colors hover:text-ink ${active === id ? "text-ink" : "text-ink-soft"}`;
 
+  useEffect(() => {
+    setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+  }, []);
+
   const applyTheme = (next: "light" | "dark") => {
+    setTheme(next);
     document.documentElement.dataset.theme = next;
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", next === "dark" ? "#111111" : "#F3EEE3");
     try {
@@ -98,10 +104,13 @@ export default function Navigation() {
             type="button"
             className="rounded-full border border-line px-3 py-2 font-mono text-[11px] transition-colors hover:border-ink"
             onClick={toggleTheme}
-            aria-label="Toggle light and dark theme"
+            aria-label={`Theme: ${theme}. Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+            aria-pressed={theme === "dark"}
             title="Toggle light and dark theme"
           >
-            LIGHT / DARK
+            <span className={theme === "light" ? "font-bold text-ink underline decoration-burnt decoration-2 underline-offset-4" : "text-ink-soft"}>LIGHT</span>
+            <span aria-hidden className="mx-1 text-ink-soft">/</span>
+            <span className={theme === "dark" ? "font-bold text-ink underline decoration-burnt decoration-2 underline-offset-4" : "text-ink-soft"}>DARK</span>
           </button>
           <a href="#contact" className="hidden rounded-full bg-burnt px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-cream sm:inline-flex">
             Hire me

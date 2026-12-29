@@ -101,17 +101,17 @@ export default function Toolkit() {
 
   return (
     <Section id="toolkit" label="Skills and capabilities">
-      <div className="grid gap-6 md:grid-cols-[.9fr_1.1fr] md:items-end">
+      <div className="grid gap-6 md:grid-cols-[1.1fr_.9fr] md:items-end">
         <div>
           <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">02 / CAPABILITIES</p>
-          <h2 data-reveal className="mt-3 max-w-xl font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">Skills and capabilities</h2>
+          <h2 data-reveal className="section-heading mt-3 max-w-xl font-display text-4xl font-semibold tracking-[-0.03em] md:text-5xl">Skills and capabilities</h2>
         </div>
         <p data-reveal className="max-w-xl text-base leading-relaxed text-ink-soft md:justify-self-end md:text-lg">
           Backend and full-stack development is what I build with; cloud, infrastructure, and DevOps are what I&apos;m exploring.
         </p>
       </div>
 
-      <div className="mt-10 grid gap-12 lg:grid-cols-[1.05fr_.95fr] lg:gap-16">
+      <div className="mt-8 grid gap-10 lg:grid-cols-[1.05fr_.95fr] lg:gap-14">
         <div data-reveal data-fabrication-target className="toolkit-field">
           <div className="mb-6 flex items-end justify-between gap-4 border-b border-line pb-4">
             <div>
@@ -121,7 +121,7 @@ export default function Toolkit() {
             <span className="font-mono text-[10px] text-ink-soft">01 — 14</span>
           </div>
 
-          <div className="space-y-8">
+          <div className="space-y-6">
             {skillGroups.map((group) => (
               <div key={group.category}>
                 <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.14em] text-ink-soft">{group.category}</p>
@@ -159,7 +159,7 @@ export default function Toolkit() {
           </ul>
         </div>
 
-        <div className="toolkit-capabilities">
+        <div className="toolkit-capabilities lg:sticky lg:top-24 lg:self-start">
           <div className="mb-2 flex items-center justify-between border-b border-line pb-4">
             <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft">Engineering capabilities</p>
             <span className="font-mono text-[10px] text-ink-soft">FOUR DISCIPLINES</span>
@@ -174,7 +174,7 @@ export default function Toolkit() {
                   <span className="toolkit-cap-index" aria-hidden="true">{capability.number}</span>
                   <div className="min-w-0">
                     <div className="flex items-start justify-between gap-4">
-                      <h3 className="font-display text-xl font-semibold leading-tight tracking-[-0.03em] md:text-2xl">{capability.title}</h3>
+                      <h3 className="section-heading font-display text-xl font-semibold leading-tight tracking-[-0.03em] md:text-[1.35rem]">{capability.title}</h3>
                       <span className="mt-1 flex shrink-0 items-center gap-2 font-mono text-[10px] text-ink-soft"><LevelDot level={capability.level} />{LEVEL_LABEL[capability.level]}</span>
                     </div>
                     <p className="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">{capability.body}</p>

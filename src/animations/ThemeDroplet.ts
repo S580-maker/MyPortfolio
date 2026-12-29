@@ -63,7 +63,7 @@ export function runThemeDroplet(
           { transform: `translate(${origin.x}px, ${origin.y}px) scale(0.2, 0.2)`, opacity: 0 },
           { transform: `translate(${origin.x}px, ${origin.y + 12}px) scale(1, 1.18)`, opacity: 1 },
         ],
-        { duration: 210, easing: "cubic-bezier(.2,.7,.3,1)", fill: "forwards" },
+        { duration: 120, easing: "cubic-bezier(.2,.7,.3,1)", fill: "forwards" },
       );
       await settle(detach);
 
@@ -76,7 +76,7 @@ export function runThemeDroplet(
           },
           { transform: `translate(${impactX}px, ${impactY}px) scale(1.08, 1.38)` },
         ],
-        { duration: 860, easing: "cubic-bezier(.45,.02,.78,.35)", fill: "forwards" },
+        { duration: 480, easing: "cubic-bezier(.45,.02,.78,.35)", fill: "forwards" },
       );
       await settle(fall);
 
@@ -85,7 +85,7 @@ export function runThemeDroplet(
           { transform: `translate(${impactX}px, ${impactY}px) scale(1.08, 1.38)` },
           { transform: `translate(${impactX}px, ${impactY + 5}px) scale(1.5, 0.5)` },
         ],
-        { duration: 150, easing: "ease-out", fill: "forwards" },
+        { duration: 100, easing: "ease-out", fill: "forwards" },
       );
       await settle(squash);
       drop.remove();
@@ -134,7 +134,7 @@ export function runThemeDroplet(
         )));
       }
 
-      await new Promise((resolve) => setTimeout(resolve, 380));
+      await new Promise((resolve) => setTimeout(resolve, 120));
 
       const radius = Math.hypot(
         Math.max(impactX, vw - impactX),
@@ -150,14 +150,14 @@ export function runThemeDroplet(
           { clipPath: `circle(0px at ${impactX}px ${impactY}px)` },
           { clipPath: `circle(${radius}px at ${impactX}px ${impactY}px)` },
         ],
-        { duration: 760, easing: "cubic-bezier(.5,.06,.3,1)", fill: "forwards" },
+        { duration: 450, easing: "cubic-bezier(.5,.06,.3,1)", fill: "forwards" },
       );
       await settle(spread);
 
       onCover();
       const reveal = overlay.animate(
         [{ opacity: 1 }, { opacity: 0 }],
-        { duration: 260, easing: "ease-in-out", fill: "forwards" },
+        { duration: 180, easing: "ease-in-out", fill: "forwards" },
       );
       await settle(reveal);
       await Promise.allSettled(splashBits);

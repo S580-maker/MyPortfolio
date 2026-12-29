@@ -7,7 +7,7 @@ export default function About() {
   return (
     <Section id="about" label="About me">
       <p data-reveal className="section-tag font-mono text-xs tracking-[0.16em] text-ink-soft">03 / ABOUT</p>
-      <h2 data-reveal className="mt-3 max-w-4xl font-display text-4xl font-semibold leading-[1.05] tracking-[-0.03em] md:text-6xl">
+      <h2 data-reveal className="mt-3 max-w-4xl section-heading font-display text-4xl font-semibold leading-[1.05] tracking-[-0.03em] md:text-6xl">
         {site.about.headline}
       </h2>
       <div className="mt-10 grid gap-8 md:grid-cols-[minmax(12rem,.55fr)_1.45fr] md:gap-12">
@@ -23,7 +23,7 @@ export default function About() {
           </div>
           <div className="pt-2">
             <p className="font-display font-semibold">{site.name}</p>
-            <p className="mt-1 max-w-[16ch] text-sm leading-relaxed text-ink-soft">Backend / Full-Stack Developer · Cloud &amp; DevOps: exploring</p>
+            <p className="mt-1 max-w-[16ch] text-sm leading-relaxed text-ink-soft">Backend / Full-Stack Developer · Exploring cloud &amp; DevOps</p>
           </div>
         </div>
         <div className="relative">

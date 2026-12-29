@@ -96,7 +96,7 @@ export default function ProjectGallery({ projects }: { projects: Project[] }) {
   };
 
   return (
-    <div data-projects-stage data-fabrication-target data-build-item className="project-gallery mt-10 md:mt-12">
+    <div data-projects-stage data-fabrication-target data-build-item className="project-gallery mt-8 md:mt-10">
       <div
         className="project-gallery-stage"
         role="region"
@@ -125,9 +125,9 @@ export default function ProjectGallery({ projects }: { projects: Project[] }) {
                 type="button"
                 className={`project-gallery-card ${isActive ? "is-active" : "is-preview"}`}
                 style={{
-                  transform: `translate(-50%, -50%) translateX(${offset * 38}%) translateZ(${isActive ? 0 : -160}px) rotateY(${offset * 9}deg) scale(${isActive ? 1 : 0.58})`,
+                  transform: `translate(-50%, -50%) translateX(${offset * 34}%) translateZ(${isActive ? 0 : -160}px) rotateY(${offset * 9}deg) scale(${isActive ? 1 : 0.52})`,
                   zIndex: isActive ? 3 : 2,
-                  opacity: Math.abs(offset) > 1 ? 0 : 1,
+                  opacity: Math.abs(offset) > 1 ? 0 : isActive ? 1 : 0.55,
                 }}
                 data-gallery-index={index}
                 aria-label={`Show ${item.title}`}
